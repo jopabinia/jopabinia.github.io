@@ -1,3 +1,7 @@
+# Contact
+
+jowolfe(at)g(dot)harvard(dot)edu
+
 # Joanna M. Wolfe publications
 
 Wolfe, J.M. 2026. Evolution: The earliest bugs were shrimps. Current Biology 36: R1306-R1323. [pdf](pdfs/Wolfe_2026.pdf)
